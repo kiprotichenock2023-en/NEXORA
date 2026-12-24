@@ -494,3 +494,14 @@ html {
     transform: translateY(-5px);
     background: #ffffff;
 }
+/* NEXORA NAVBAR LOGO */
+.navbar .logo {
+    display: flex;
+    align-items: center;
+}
+
+.navbar .logo img {
+    height: 50px;
+    width: auto;
+    object-fit: contain;
+}
