@@ -494,4 +494,15 @@ html {
     transform: translateY(-5px);
     background: #ffffff;
 }
-
+/*DESKTOP LOGO SIZE */
+.navbar .logo {
+    display: flex;
+    align-items: center;
+}
+.navbar .logo img {
+    display: block;
+    height: 35px;
+    max-width: 150px;
+    width: auto;
+    object-fit: contain;
+}
