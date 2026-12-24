@@ -501,7 +501,8 @@ html {
 }
 
 .navbar .logo img {
-    height: 50px;
+    height: 35px;
+    max-width:150px;
     width: auto;
     object-fit: contain;
 }
